@@ -139,7 +139,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `draw_وتر` | `PIL.ImageDraw2.Draw.chord` | دالة |
 | `draw_وسائط_arc` | `PIL.ImageDraw2.Draw.arc` | دالة |
 | `draw_يلليبسي` | `PIL.ImageDraw2.Draw.ellipse` | دالة |
-| `embed_لون` | `PIL.ImageText.Text.embed_color` | دالة |
 | `eval_سياق_MODIFIER` | `jinja2.nodes.EvalContextModifier` | دالة |
 | `extent_حوّل` | `PIL.ImageTransform.ExtentTransform` | دالة |
 | `fix_إزاحة` | `PIL.TiffImagePlugin.AppendingTiffWriter.fixOffsets` | دالة |
@@ -225,7 +224,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `أنا_صورة_ملف_موضع` | `PIL.ImImagePlugin.ImImageFile.tell` | دالة |
 | `أنا_صورة_ملف_هو_متحرك` | `PIL.ImImagePlugin.ImImageFile.is_animated` | دالة |
 | `أنماط_يم_قوي_عنصر` | `markdown.inlinepatterns.EmStrongItem` | دالة |
-| `أنواع_كسول_ملف` | `click.types.LazyFile` | دالة |
 | `أنواع_وسائط_BOOL` | `click.types.BOOL` | دالة |
 | `أول_مسار` | `pathspec.RecursionError.first_path` | دالة |
 | `أيقونة_رأس` | `PIL.IcoImagePlugin.IconHeader` | دالة |
@@ -307,13 +305,11 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `احصل_صحيح` | `fire.test_components_py3.WithDefaultsAndTypes.get_int` | دالة |
 | `احصل_صندوق_سطر_محارف` | `fire.console.console_attr.ConsoleAttr.GetBoxLineCharacters` | دالة |
 | `احصل_صنف_و_عنوان` | `markdown.extensions.admonition.AdmonitionProcessor.get_class_and_title` | دالة |
-| `احصل_طول` | `PIL.ImageText.Text.get_length` | دالة |
 | `احصل_على_بيكسيلس` | `PIL.ImageMorph.MorphOp.get_on_pixels` | دالة |
 | `احصل_كامل_معطى_مواصفة` | `fire.inspectutils.GetFullArgSpec` | دالة |
 | `احصل_كل_قواعد` | `markdown_it.MarkdownIt.get_all_rules` | دالة |
 | `احصل_كومبيليد_ريج_exp` | `markdown.extensions.wikilinks.WikiLinksInlineProcessor.getCompiledRegExp` | دالة |
 | `احصل_لوت` | `PIL.ImageMorph.LutBuilder.get_lut` | دالة |
-| `احصل_محاذ` | `PIL.ImageText.Text.get_bbox` | دالة |
 | `احصل_محرف_display_عرض` | `fire.console.console_attr.GetCharacterDisplayWidth` | دالة |
 | `احصل_مخزن_من_ملف` | `PIL.PdfParser.PdfParser.get_buf_from_file` | دالة |
 | `احصل_مرمّز_قيمة` | `fire.console.encoding.GetEncodedValue` | دالة |
@@ -685,8 +681,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `بابيل_استخرج` | `jinja2.ext.babel_extract` | دالة |
 | `باسه_اكتمال` | `click.shell_completion.BashComplete` | دالة |
 | `باسه_اكتمال_مصدر` | `click.shell_completion.BashComplete.source` | دالة |
-| `باكيفي_إفراغ_غلاف` | `click.core.PacifyFlushWrapper` | دالة |
-| `باكيفي_إفراغ_غلاف_إفراغ` | `click.core.PacifyFlushWrapper.flush` | دالة |
 | `بالفعل_registered_خطأ` | `pathspec.util.AlreadyRegisteredError` | دالة |
 | `بالفعل_registered_خطأ_اسم` | `pathspec.util.AlreadyRegisteredError.name` | دالة |
 | `بالفعل_registered_خطأ_رسالة` | `pathspec.util.AlreadyRegisteredError.message` | دالة |
@@ -953,7 +947,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `جيتكهار` | `click.getchar` | دالة |
 | `جيتكهونكس` | `PIL.PngImagePlugin.getchunks` | دالة |
 | `جيتكولور` | `PIL.ImageColor.getcolor` | دالة |
-| `جيتلينجته` | `PIL.ImageFont.BaseImageFont.getlength` | دالة |
 | `جيتمودي` | `PIL.ImageMode.getmode` | دالة |
 | `جيتموديباسي` | `PIL.Image.getmodebase` | دالة |
 | `جيتموديباندس` | `PIL.Image.getmodebands` | دالة |
@@ -979,7 +972,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `حالة_مضمّن_حرفي` | `markdown_it.rules_inline.state_inline.Literal` | دالة |
 | `حالة_نواة` | `markdown_it.main.StateCore` | دالة |
 | `حالة_نواة_بيئة_نوع` | `markdown_it.rules_core.state_core.EnvType` | دالة |
-| `حالة_نواة_مصدر` | `markdown_it.main.StateCore.src` | دالة |
 | `حالة_نواة_مصدر_حرف_شيفرة` | `markdown_it.main.StateCore.srcCharCode` | دالة |
 | `حالي_صورة_ملف` | `PIL.CurImagePlugin.CurImageFile` | دالة |
 | `حالي_صورة_ملف_حمّل_جهّز` | `PIL.CurImagePlugin.CurImageFile.load_prepare` | دالة |
@@ -1029,7 +1021,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `خاصية_كـ_ثابت` | `jinja2.nodes.Getattr.as_const` | دالة |
 | `خط_متغير` | `PIL.ImageFont.FreeTypeFont.font_variant` | دالة |
 | `خط_ملف` | `PIL.FontFile.FontFile` | دالة |
-| `خط_ملف_إلى_يماجيفونت` | `PIL.FontFile.FontFile.to_imagefont` | دالة |
 | `خط_ملف_احفظ` | `PIL.FontFile.FontFile.save` | دالة |
 | `خط_ملف_شيفرة` | `PIL.FontFile.FontFile.compile` | دالة |
 | `خطأ_رايسير` | `fire.test_components.ErrorRaiser` | دالة |
@@ -1139,7 +1130,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `سبيدير_صورة_ملف_موضع` | `PIL.SpiderImagePlugin.SpiderImageFile.tell` | دالة |
 | `سبين_علامة` | `fire.console.console_attr.ProgressTrackerSymbolsAscii.spin_marks` | دالة |
 | `ستاسهيد_HTML_2_نص` | `markdown.extensions.toc.stashedHTML2text` | دالة |
-| `ستروكي` | `PIL.ImageText.Text.stroke` | دالة |
 | `سجر_حالة_مكرّر` | `wcwidth.sgr_state.Iterator` | دالة |
 | `سجي_صورة_ملف` | `PIL.SgiImagePlugin.SgiImageFile` | دالة |
 | `سطر_تيكستببوكس` | `PIL.ImageDraw.ImageDraw.multiline_textbbox` | دالة |
@@ -1269,7 +1259,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `صورة_ملف_مجلد_مسمّى` | `PIL.TiffImagePlugin.ImageFileDirectory.named` | دالة |
 | `صورة_ملف_مجلد_وسوم` | `PIL.TiffImagePlugin.ImageFileDirectory.tags` | دالة |
 | `صورة_نافذة` | `PIL.ImageWin.ImageWindow` | دالة |
-| `صورة_نص_نص` | `PIL.ImageText.Text` | دالة |
 | `صورة_وبس_توسيع` | `PIL.ImageOps.expand` | دالة |
 | `صورة_وبس_قص` | `PIL.ImageOps.crop` | دالة |
 | `صورة_وبس_قلب` | `PIL.ImageOps.flip` | دالة |
@@ -1358,8 +1347,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `قاعدة_خيارات_نوع` | `markdown_it.ruler.RuleOptionsType` | دالة |
 | `قاعدة_دالة_مضمّن_2_نوع` | `markdown_it.parser_inline.RuleFuncInline2Type` | دالة |
 | `قاعدة_دالة_نواة_نوع` | `markdown_it.parser_core.RuleFuncCoreType` | دالة |
-| `قاعدة_صورة_خط` | `PIL.ImageFont.BaseImageFont` | دالة |
-| `قاعدة_صورة_خط_جيتببوكس` | `PIL.ImageFont.BaseImageFont.getbbox` | دالة |
 | `قالب_اسسيرتيون_خطأ` | `jinja2.TemplateAssertionError` | دالة |
 | `قالب_تعبير` | `jinja2.environment.TemplateExpression` | دالة |
 | `قديم_معاملات` | `PIL.TiffImagePlugin.ImageFileDirectory.legacy_api` | دالة |
@@ -1430,7 +1417,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `كسريف_جدول` | `PIL.PdfParser.XrefTable` | دالة |
 | `كسريف_جدول_كتابة` | `PIL.PdfParser.XrefTable.write` | دالة |
 | `كسريف_جدول_مفاتيح` | `PIL.PdfParser.XrefTable.keys` | دالة |
-| `كسول_ملف_إغلاق_ينتيلليجينتلي` | `click.types.LazyFile.close_intelligently` | دالة |
 | `كـ_منطقي` | `fire.test_components.BoolConverter.as_bool` | دالة |
 | `كفت_تعداد` | `PIL.TiffTags.TagInfo.cvt_enum` | دالة |
 | `كل_إطار` | `PIL.ImageSequence.all_frames` | دالة |
@@ -1606,7 +1592,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `نص_سيزينج_display_عرض` | `wcwidth.TextSizing.display_width` | دالة |
 | `نص_سيزينج_معاملات` | `wcwidth.TextSizingParams` | دالة |
 | `نص_سيزينج_معاملات_اعمل_تسلسل` | `wcwidth.TextSizingParams.make_sequence` | دالة |
-| `نص_لفّ` | `PIL.ImageText.Text.wrap` | دالة |
 | `نص_نص_أنواع` | `fire.console.text.TextTypes` | دالة |
 | `نص_نص_سمات` | `fire.console.text.TextAttributes` | دالة |
 | `نقرة_pop_سياق` | `click.pass_context` | دالة |
@@ -1746,7 +1731,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `وسائط_eval_سياق_احفظ_2` | `jinja2.nodes.EvalContext.save` | دالة |
 | `وسائط_eval_سياق_ارجع_2` | `jinja2.nodes.EvalContext.revert` | دالة |
 | `وسائط_fix_IFD` | `PIL.TiffImagePlugin.AppendingTiffWriter.fixIFD` | دالة |
-| `وسائط_getmask` | `PIL.ImageFont.BaseImageFont.getmask` | دالة |
 | `وسائط_getmask_2` | `PIL.ImageFont.FreeTypeFont.getmask2` | دالة |
 | `وسائط_getname` | `PIL.ImageFont.FreeTypeFont.getname` | دالة |
 | `وسائط_intent` | `PIL.ImageCms.Intent` | دالة |
@@ -1830,8 +1814,6 @@ pip install pillow click fire jinja2 Markdown markdown-it-py mdurl pathspec tqdm
 | `وسائط_صورة_دوّر` | `PIL.Image.Transpose` | دالة |
 | `وسائط_صورة_صورة_ارتفاع` | `PIL.ImageTk.PhotoImage.height` | دالة |
 | `وسائط_صورة_صورة_عرض` | `PIL.ImageTk.PhotoImage.width` | دالة |
-| `وسائط_كسول_ملف_إغلاق` | `click.types.LazyFile.close` | دالة |
-| `وسائط_كسول_ملف_افتح` | `click.types.LazyFile.open` | دالة |
 | `وسائط_كيكلير_التالي` | `jinja2.utils.Cycler.next` | دالة |
 | `وسائط_كيكلير_الضبط` | `jinja2.utils.Cycler.reset` | دالة |
 | `وسائط_كيكلير_حالي` | `jinja2.utils.Cycler.current` | دالة |
