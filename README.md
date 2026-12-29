@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة mediadeep للغة APL
 
 كلمات عربية للغة APL تلف PIL, click, fire, jinja2, markdown, markdown_it, mdurl, pathspec, tqdm, wcwidth.
